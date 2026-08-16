@@ -1,1 +1,19 @@
+# Node dependencies
 /react-client/node_modules
+/react-client/build
+
+# Maven target outputs
+target/
+Spring Web/target/
+*/target/
+
+# Environment files
+.env
+.env.local
+*.env
+!.env.example
+
+# IDE files
+.idea/
+*.iml
+.DS_Store
